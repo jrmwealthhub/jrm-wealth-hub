@@ -1,0 +1,131 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#126b3a">
+<title>JRM Wealth Hub | Create. Connect. Earn.</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f8f5;color:#193323}
+header{background:#126b3a;color:white;padding:20px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:900}
+nav a{color:white;text-decoration:none;font-size:13px;margin:5px}
+.hero{background:linear-gradient(135deg,#126b3a,#24a45d);color:white;padding:55px 22px;text-align:center}
+.hero h1{font-size:36px;margin:0 0 15px}
+.hero p{line-height:1.7}
+.btn{display:inline-block;background:#f2c94c;color:#173b25;padding:13px 20px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:12px;border:0;cursor:pointer}
+section{padding:30px 18px;max-width:1050px;margin:auto}
+h2{text-align:center;color:#126b3a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
+.card{background:white;padding:20px;border-radius:13px;box-shadow:0 2px 10px #0000000c;text-align:center}
+.card h3{color:#126b3a}
+.icon{font-size:30px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.product{background:white;border-radius:12px;padding:20px}
+.product p{color:#65756a;line-height:1.5}
+.product button{background:#126b3a;color:white;border:0;border-radius:7px;padding:11px;width:100%;cursor:pointer}
+footer{background:#104d2e;color:white;text-align:center;padding:25px;line-height:1.8}
+.small{font-size:12px;color:#68796d}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">JRM WEALTH HUB</div>
+<div>
+<a href="#home">Home</a>
+<a href="#market">Marketplace</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<h1>Create. Connect. Sell. Earn. Grow.</h1>
+<p>Your gateway to business opportunities, digital products,
+professional services and learning resources.</p>
+<a class="btn" href="#market">Explore Marketplace</a>
+</div>
+
+<section id="services">
+<h2>Explore JRM Wealth Hub</h2>
+<div class="grid">
+<div class="card"><div class="icon">🛍️</div>
+<h3>Marketplace</h3><p>Discover products and digital resources.</p></div>
+<div class="card"><div class="icon">🏪</div>
+<h3>My Store</h3><p>Showcase your business and products.</p></div>
+<div class="card"><div class="icon">💼</div>
+<h3>Services</h3><p>Discover professional service providers.</p></div>
+<div class="card"><div class="icon">🎓</div>
+<h3>Learning</h3><p>Discover skills and educational resources.</p></div>
+<div class="card"><div class="icon">📢</div>
+<h3>Advertising</h3><p>Promote your business to customers.</p></div>
+<div class="card"><div class="icon">🎁</div>
+<h3>Rewards</h3><p>Discover our future referral programme.</p></div>
+</div>
+</section>
+
+<section id="market">
+<h2>Featured Marketplace</h2>
+<p style="text-align:center">Discover products and services from our growing business community.</p>
+<div class="products">
+<div class="product">
+<h3>Digital Books</h3>
+<p>Discover ebooks, guides and digital learning materials.</p>
+<button onclick="contactUs('Digital Books')">Enquire now</button>
+</div>
+<div class="product">
+<h3>Business Services</h3>
+<p>Find writing, graphics, marketing and other services.</p>
+<button onclick="contactUs('Business Services')">Enquire now</button>
+</div>
+<div class="product">
+<h3>Business Promotion</h3>
+<p>Give your business an opportunity to reach more customers.</p>
+<button onclick="contactUs('Business Promotion')">Enquire now</button>
+</div>
+</div>
+<p class="small" style="text-align:center">Sample categories. Live seller listings will be added in a later stage.</p>
+</section>
+
+<section>
+<div class="card">
+<h2>Are you a business owner?</h2>
+<p>Join the JRM Wealth Hub community and prepare to showcase your products and services.</p>
+<a class="btn" href="#contact">Become a Seller</a>
+</div>
+</section>
+
+<section id="contact">
+<h2>Join Our Community</h2>
+<div class="card">
+<p>Interested in shopping, selling or promoting your business?</p>
+<p>Contact the JRM Wealth Hub team.</p>
+<a class="btn" href="https://wa.me/2349039705759?text=Hello%20JRM%20Wealth%20Hub" target="_blank">Chat on WhatsApp</a>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>JRM WEALTH HUB</strong><br>
+Owned by JRM Global Ventures<br>
+Create. Connect. Sell. Earn. Grow.<br>
+<p>Building opportunities for Nigeria and the world.</p>
+<small>© 2026 JRM Global Ventures. All rights reserved.</small>
+</footer>
+
+<script>
+function contactUs(category){
+const message="Hello JRM Wealth Hub. I am interested in "+category+".";
+window.open("https://wa.me/2349039705759?text="+encodeURIComponent(message),"_blank");
+}
+</script>
+</body>
+</html>
